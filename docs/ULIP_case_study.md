@@ -303,44 +303,5 @@ Prepare an actuarial report addressing:
 9. What assumptions should be monitored?
 10. Would you recommend launching this ULIP?
 
-## **Expected technical implementation**
 
-I recommend developing the project in Python using the following structure:
 
-| Module                    | Implementation      |
-| ------------------------- | ------------------- |
-| Mortality model           | NumPy, Pandas       |
-| Premium allocation        | Python              |
-| Unit and NAV calculations | NumPy               |
-| Investment projection     | NumPy               |
-| Mortality charges         | Actuarial functions |
-| Cash flow modelling       | Pandas              |
-| Profitability             | NumPy, SciPy        |
-| Sensitivity analysis      | Matplotlib          |
-| Dashboard                 | Streamlit           |
-
-## **Important: Three modelling distinctions**
-
-1. **Traditional participating insurance:** Bonuses are declared under the participating policy's terms.
-2. **ULIP:** Investment returns are reflected through the fund value and NAV. Loyalty additions may apply if specified in the contract.
-3. **Term insurance:** Provides life protection without an investment fund or conventional maturity benefit in a pure term design.
-
-## **My suggested implementation order**
-
-1. **Stage 1 – Core ULIP engine**
-
-   Premium allocation, units, NAV and fund value.
-2. **Stage 2 – Actuarial engine**
-
-   Mortality table, sum at risk, mortality charges and death benefits.
-3. **Stage 3 – Financial modelling**
-
-   Expenses, fund charges, surrender and maturity benefits.
-4. **Stage 4 – Valuation and profitability**
-
-   Cash flows, liabilities, non-unit reserves and shareholder profit.
-5. **Stage 5 – Advanced analytics**
-
-   Stress testing, investment scenarios and Streamlit dashboard.
-
-**One important recommendation:** Since you are developing an actuarial portfolio, keep this ULIP project separate from your existing term assurance engine. Together, they will demonstrate knowledge of both traditional life insurance mathematics and investment-linked insurance modelling.
