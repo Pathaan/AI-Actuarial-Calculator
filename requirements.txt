@@ -5,4 +5,8 @@ matplotlib
 seaborn 
 jupyter 
 openpyxl 
-pytestgit
+pytest
+streamlit>=1.40
+pandas
+numpy
+plotly
